@@ -1,0 +1,81 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+    width: 350px;
+}
+
+h1 {
+    color: #203449;
+    margin-bottom: 25px;
+}
+
+.equipe {
+    margin: 20px 0;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+span {
+    color: #333;
+    font-size: 28px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #203449;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #087f8c;
+}
+
+#mensagem {
+    margin: 20px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.zerar {
+    background-color: #b83232;
+    width: 80%;
+}
+
+.zerar:hover {
+    background-color: #8f2020;
+}
+
+.vencedor {
+    color: green;
+}
+
+.perdedor {
+    color: #333;
+}
